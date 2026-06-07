@@ -1,0 +1,85 @@
+# Copyright (C) 2026 ankesidis
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Bank Selector 1.0.9\n"
+"Report-Msgid-Bugs-To: https://github.com/ankesidis/woocommerce-bank-selector/issues\n"
+"POT-Creation-Date: 2026-06-07 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: woocommerce-bank-selector\n"
+
+#: includes/class-bacs-helper.php:146
+msgid "Select bank account for deposit"
+msgstr ""
+
+#: includes/class-blocks-integration.php:85
+#: includes/class-i18n.php:43
+msgid "Select a bank account…"
+msgstr ""
+
+#: includes/class-classic-checkout.php:79
+#: includes/class-i18n.php:42
+msgid "required"
+msgstr ""
+
+#: includes/class-classic-checkout.php:82
+msgid "Select a bank account&hellip;"
+msgstr ""
+
+#: includes/class-i18n.php:41
+#: includes/class-order-handler.php:61
+#: includes/class-order-handler.php:80
+#: includes/class-order-handler.php:134
+#: includes/class-order-handler.php:456
+msgid "Please select a bank account for your deposit."
+msgstr ""
+
+#: includes/class-order-handler.php:235
+msgid "Selected bank account"
+msgstr ""
+
+#: includes/class-order-handler.php:262
+msgid "Selected bank account"
+msgstr ""
+
+#: includes/class-order-handler.php:318
+msgid "Account name"
+msgstr ""
+
+#: includes/class-order-handler.php:322
+msgid "Bank"
+msgstr ""
+
+#: includes/class-order-handler.php:326
+msgid "Account number"
+msgstr ""
+
+#: includes/class-order-handler.php:330
+msgid "Sort code"
+msgstr ""
+
+#: includes/class-order-handler.php:334
+msgid "IBAN"
+msgstr ""
+
+#: includes/class-order-handler.php:338
+msgid "BIC"
+msgstr ""
+
+#: woocommerce-bank-selector.php:59
+msgid "WooCommerce Bank Selector requires WooCommerce to be installed and active."
+msgstr ""
+
+#: assets/js/checkout-blocks.js
+msgid "Please select a bank account for your deposit."
+msgstr ""
+
+#: assets/js/checkout-blocks.js
+msgid "required"
+msgstr ""

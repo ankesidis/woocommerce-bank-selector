@@ -1,0 +1,84 @@
+# Copyright (C) 2026 ankesidis
+# This file is distributed under the GPL-3.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Bank Selector 1.0.9\n"
+"Report-Msgid-Bugs-To: https://github.com/ankesidis/woocommerce-bank-selector/issues\n"
+"POT-Creation-Date: 2026-06-07 12:00+0000\n"
+"PO-Revision-Date: 2026-06-07 12:00+0000\n"
+"Last-Translator: ankesidis\n"
+"Language-Team: Greek\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: woocommerce-bank-selector\n"
+
+#: includes/class-bacs-helper.php:146
+#: includes/class-i18n.php:44
+msgid "Select bank account for deposit"
+msgstr "Επιλέξτε τραπεζικό λογαριασμό για κατάθεση"
+
+#: includes/class-blocks-integration.php:85
+#: includes/class-i18n.php:43
+msgid "Select a bank account…"
+msgstr "Επιλέξτε τραπεζικό λογαριασμό…"
+
+#: includes/class-classic-checkout.php:79
+#: includes/class-i18n.php:42
+msgid "required"
+msgstr "υποχρεωτικό"
+
+#: includes/class-classic-checkout.php:82
+msgid "Select a bank account&hellip;"
+msgstr "Επιλέξτε τραπεζικό λογαριασμό…"
+
+#: includes/class-i18n.php:41
+#: includes/class-order-handler.php:61
+#: includes/class-order-handler.php:80
+#: includes/class-order-handler.php:134
+#: includes/class-order-handler.php:456
+msgid "Please select a bank account for your deposit."
+msgstr "Παρακαλώ επιλέξτε τραπεζικό λογαριασμό για την κατάθεσή σας."
+
+#: includes/class-order-handler.php:235
+#: includes/class-order-handler.php:262
+msgid "Selected bank account"
+msgstr "Επιλεγμένος τραπεζικός λογαριασμός"
+
+#: includes/class-order-handler.php:318
+msgid "Account name"
+msgstr "Όνομα λογαριασμού"
+
+#: includes/class-order-handler.php:322
+msgid "Bank"
+msgstr "Τράπεζα"
+
+#: includes/class-order-handler.php:326
+msgid "Account number"
+msgstr "Αριθμός λογαριασμού"
+
+#: includes/class-order-handler.php:330
+msgid "Sort code"
+msgstr "Κωδικός ταξινόμησης"
+
+#: includes/class-order-handler.php:334
+msgid "IBAN"
+msgstr "IBAN"
+
+#: includes/class-order-handler.php:338
+msgid "BIC"
+msgstr "BIC"
+
+#: woocommerce-bank-selector.php:59
+msgid "WooCommerce Bank Selector requires WooCommerce to be installed and active."
+msgstr "Το WooCommerce Bank Selector απαιτεί εγκατεστημένο και ενεργό WooCommerce."
+
+#: assets/js/checkout-blocks.js
+msgid "Please select a bank account for your deposit."
+msgstr "Παρακαλώ επιλέξτε τραπεζικό λογαριασμό για την κατάθεσή σας."
+
+#: assets/js/checkout-blocks.js
+msgid "required"
+msgstr "υποχρεωτικό"

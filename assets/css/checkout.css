@@ -1,0 +1,27 @@
+.wc-bank-selector-field {
+	margin: 1em 0;
+}
+
+.wc-bank-selector-field label {
+	display: block;
+	margin-bottom: 0.5em;
+	font-weight: 600;
+}
+
+.wc-bank-selector-select {
+	width: 100%;
+	max-width: 100%;
+}
+
+.wc-bank-selector-account-details {
+	margin: 0;
+	padding-left: 1.2em;
+}
+
+.wc-bank-selector-admin-order-details {
+	margin-top: 1em;
+}
+
+.woocommerce-bank-selector-order-details {
+	margin-top: 2em;
+}
